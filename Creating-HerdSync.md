@@ -1,1 +1,0 @@
-Ins and outs, do's and don'ts while creating the project 'HerdSync'.
